@@ -2,6 +2,8 @@
 
 <p align="center"><img src="brand/odp-mark-black.png" width="320" alt="ODP — white original mark on black"></p>
 
+**🇬🇧 English** · [🇷🇺 Русский](README.ru.md)
+
 **Visual identity and design resources for Object Digital Passport.**
 
 [ODP overview](https://github.com/object-digital-passport) · [Specifications](https://github.com/object-digital-passport/specifications) · [Design discussions](https://github.com/object-digital-passport/specifications/discussions)
